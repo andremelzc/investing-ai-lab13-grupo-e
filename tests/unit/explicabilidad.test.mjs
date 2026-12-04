@@ -14,6 +14,21 @@ test("contrato: toda explicación tiene ficha y suma", () => {
   for (const o of C.optimizacion) assert.ok(ids.has(o.id) && X.cuadre(o).cumple, o.id);
 });
 
+test("sistema base: cubre todos los modelos y carteras, y todo suma", () => {
+  const S = leerJSON("data_explica", "sistema_base.json");
+  const c05 = dato("05_clasificadores_binarios.json");
+  const activos = Object.keys(c05.predicciones).length;
+  for (const familia of ["clasificacion", "regresion"]) {
+    const lista = S.explicaciones.filter(e => e.familia === familia);
+    assert.equal(lista.length, c05.modelos.length, familia);
+    for (const e of lista) { assert.equal(e.locales.length, activos, e.id); for (const l of e.locales) assert.ok(X.aditividad(l).cumple, e.id + " " + l.activo); }
+  }
+  const ids = new Set(S.fichas.map(f => f.id));
+  for (const e of S.explicaciones) assert.ok(ids.has(e.id), e.id);
+  assert.equal(S.optimizacion.length, S.cobertura.optimizacion);
+  for (const o of S.optimizacion) assert.ok(ids.has(o.id) && X.cuadre(o).cumple, o.id);
+});
+
 test("una explicación alterada no suma", () => {
   const l = structuredClone(C.explicaciones[0].locales[0]); l.salida += 0.01;
   assert.equal(X.aditividad(l).cumple, false);

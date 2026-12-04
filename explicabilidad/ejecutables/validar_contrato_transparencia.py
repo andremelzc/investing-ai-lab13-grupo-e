@@ -52,6 +52,20 @@ def validar(d):
         a = o["activos"]
         if "valor_juego_menor_vol" in o:
             exigir(abs(sum(x["shapley_menor_vol"] for x in a) - o["valor_juego_menor_vol"]) < 1e-3, f"{o['id']}: Shapley (menor volatilidad) no cumple eficiencia")
+    cobertura = d.get("cobertura")
+    if cobertura:
+        for familia, n in cobertura.items():
+            lista = d.get("optimizacion", []) if familia == "optimizacion" else [e for e in d.get("explicaciones", []) if e.get("familia") == familia]
+            exigir(len(lista) == n, f"cobertura de {familia}: {len(lista)} de {n}")
+        for e in d.get("explicaciones", []):
+            exigir(bool(e.get("metodo")) and "exacto" in e, f"{e.get('id')}: no declara el método")
+            exigir(bool(e.get("permutacion")) and bool(e.get("permutacion_grupos")), f"{e.get('id')}: falta la permutación individual o agrupada")
+            if e.get("familia") == "regresion":
+                for loc in e.get("locales", []):
+                    b = loc.get("banda") or {}
+                    exigir("p10" in b and "p90" in b and b["p10"] <= b["p90"], f"{e.get('id')} {loc.get('activo')}: regresión sin banda válida")
+        for o in d.get("optimizacion", []):
+            exigir(bool(o.get("fuera_de_muestra")) and bool(o.get("definicion_shapley")) and bool(o.get("origen_mu")), f"{o.get('id')}: falta fuera de muestra, juego u origen de μ")
     m = d.get("monitoreo")
     if m:
         exigir(m.get("estado") in ("VERDE", "ÁMBAR", "ROJO"), "estado de monitoreo inválido")

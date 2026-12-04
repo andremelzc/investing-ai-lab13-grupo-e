@@ -5,25 +5,27 @@
 <body data-page="explicabilidad"><main>
 <h1 data-i18n="explicabilidad.titulo">Explicabilidad</h1>
 <p class="sub" data-i18n="explicabilidad.sub">¿Por qué dice cada modelo lo que dice, y qué tan bien lo hace?</p>
+<section class="card"><label for="conjunto" data-i18n="explicabilidad.conjunto">Conjunto de modelos</label> <select id="conjunto"></select></section>
 <div id="ficha"></div>
 <section class="card"><h2 data-i18n="explicabilidad.dos_titulo">Dos módulos, dos preguntas</h2>
-  <p data-i18n="explicabilidad.dos_texto"></p></section>
+  <p id="dos-texto"></p></section>
 <section class="card" aria-labelledby="h-fichas"><h2 id="h-fichas" data-i18n="explicabilidad.fichas_titulo">Fichas de los modelos</h2>
   <p class="mut" data-i18n="explicabilidad.fichas_ayuda"></p>
   <div id="fichas"></div></section>
 <section class="card" aria-labelledby="h-detalle"><h2 id="h-detalle" data-i18n="explicabilidad.detalle_titulo">Explicación de un modelo</h2>
   <label for="modelo" data-i18n="explicabilidad.modelo">Modelo</label> <select id="modelo"></select>
-  <div id="resumen-modelo" aria-live="polite"></div></section>
+  <label for="activo-exp" data-i18n="comun.activo">Activo</label> <select id="activo-exp"></select>
+  <div id="resumen-modelo" aria-live="polite"></div><div id="banda"></div></section>
 <div id="grafico-local"></div>
 <section class="card"><div id="tabla-global"></div><div id="tabla-permutacion"></div><div id="tabla-grupos"></div></section>
 <section class="card" aria-labelledby="h-opt"><h2 id="h-opt" data-i18n="explicabilidad.opt_titulo">Optimización</h2>
   <label for="cartera" data-i18n="explicabilidad.cartera">Cartera</label> <select id="cartera"></select>
   <div id="resumen-opt" aria-live="polite"></div><div id="tabla-opt"></div></section>
-<section class="card" aria-labelledby="h-mon"><h2 id="h-mon" data-i18n="explicabilidad.mon_titulo">Monitoreo</h2>
+<section class="card" id="sec-mon" aria-labelledby="h-mon"><h2 id="h-mon" data-i18n="explicabilidad.mon_titulo">Monitoreo</h2>
   <label for="activo-mon" data-i18n="comun.activo">Activo</label> <select id="activo-mon"></select>
   <div id="semaforo" aria-live="polite"></div><div id="tabla-variables"></div><div id="tabla-trimestres"></div></section>
-<section class="card" aria-labelledby="h-aud"><h2 id="h-aud" data-i18n="explicabilidad.aud_titulo">Auditoría</h2><div id="auditoria"></div></section>
-<p class="mut" data-i18n="explicabilidad.limites"></p>
+<section class="card" id="sec-aud" aria-labelledby="h-aud"><h2 id="h-aud" data-i18n="explicabilidad.aud_titulo">Auditoría</h2><div id="auditoria"></div></section>
+<p class="mut" id="limites"></p>
 <script src="js/common.js"></script>
 <script src="js/explicabilidad.js"></script>
 </main></body></html>

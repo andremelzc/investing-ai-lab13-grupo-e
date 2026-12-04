@@ -1,0 +1,5 @@
+# Explicación de todos los modelos del sistema base (Python 3.12 o superior).
+# Instalar torch==2.15.0 desde el índice CPU antes de este archivo.
+-r ../pipeline/requirements.txt
+shap==0.54.1
+threadpoolctl==3.8.0

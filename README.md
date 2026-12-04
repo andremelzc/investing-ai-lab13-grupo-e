@@ -3,6 +3,7 @@
 Extensión educativa del sistema base con **explicabilidad, monitoreo y auditoría**. **No es asesoría de inversión.**
 
 - Páginas nuevas: `explicabilidad.html`, `ayuda.html` y `acerca.html`; exportación CSV en Backtesting.
+- La página Explicabilidad cubre las misiones del grupo y todos los clasificadores, regresores y carteras del sistema base en Modo real.
 - Cómo se regenera y valida: [explicabilidad/README.md](explicabilidad/README.md).
 - Publicación: `.github/workflows/publicar.yml` solo despliega si el validador y las pruebas aprueban. En *Settings → Pages* elija **GitHub Actions** como origen.
 - Uso de IA: [explicabilidad/USO_DE_IA.md](explicabilidad/USO_DE_IA.md).
