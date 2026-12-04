@@ -7,4 +7,3 @@ Criterios de aceptación de las funciones completadas:
 - Ayuda y Acerca de (N): accesibles desde el menú; explican fichas, semáforo y límites; incluyen aviso y licencia; ES/EN.
 
 Verificación automática: validador del contrato y pruebas unitarias (`node --test "tests/unit/*.test.mjs"`).
-Pendiente: verificación por cada integrante.
