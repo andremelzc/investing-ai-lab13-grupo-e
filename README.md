@@ -1,3 +1,16 @@
+# Investing AI · Grupo E (Trabajo Grupal del Tema 14, Minería de Datos)
+
+Extensión educativa del sistema base con **explicabilidad, monitoreo y auditoría**. **No es asesoría de inversión.**
+
+- Páginas nuevas: `explicabilidad.html`, `ayuda.html` y `acerca.html`; exportación CSV en Backtesting.
+- Cómo se regenera y valida: [explicabilidad/README.md](explicabilidad/README.md).
+- Publicación: `.github/workflows/publicar.yml` solo despliega si el validador y las pruebas aprueban. En *Settings → Pages* elija **GitHub Actions** como origen.
+- Uso de IA: [explicabilidad/USO_DE_IA.md](explicabilidad/USO_DE_IA.md).
+
+Se conserva la licencia **CC BY 4.0** y la atribución al trabajo original. Lo que sigue es el README del sistema base.
+
+---
+
 <div align="center">
 
 # Ernesto Investing AI

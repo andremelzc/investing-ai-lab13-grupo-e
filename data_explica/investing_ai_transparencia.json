@@ -1,0 +1,4475 @@
+{
+ "contrato": "investing-ai-transparencia/1.0",
+ "origen": "TG14 del grupo (activo de monitoreo QQQ)",
+ "corte": "2026-11-19",
+ "aviso": "Material educativo. No es asesoría de inversión. Explicar un modelo no demuestra que acierte.",
+ "fichas": [
+  {
+   "id": "vol_FSM",
+   "nombre": "FSM · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.7237,
+    "ic95": [
+     0.6109,
+     0.8159
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "3a5ad0d8480e"
+  },
+  {
+   "id": "vol_BVN",
+   "nombre": "BVN · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.7419,
+    "ic95": [
+     0.5503,
+     0.8584
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "33d66f179c6e"
+  },
+  {
+   "id": "vol_SCCO",
+   "nombre": "SCCO · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.6032,
+    "ic95": [
+     0.482,
+     0.703
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "sin señal demostrada (el IC incluye 0,50)",
+   "version": "7c7f93fa484d"
+  },
+  {
+   "id": "vol_NVDA",
+   "nombre": "NVDA · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.6926,
+    "ic95": [
+     0.5721,
+     0.7935
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "eceeac4f5a02"
+  },
+  {
+   "id": "vol_VT",
+   "nombre": "VT · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.8273,
+    "ic95": [
+     0.7388,
+     0.9093
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "326d2682d9ca"
+  },
+  {
+   "id": "vol_SPY",
+   "nombre": "SPY · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.8406,
+    "ic95": [
+     0.7518,
+     0.9193
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "231d43a8c272"
+  },
+  {
+   "id": "vol_TSLA",
+   "nombre": "TSLA · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.7086,
+    "ic95": [
+     0.5992,
+     0.8019
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "16d39cbd7f64"
+  },
+  {
+   "id": "vol_B",
+   "nombre": "B · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.715,
+    "ic95": [
+     0.5778,
+     0.8272
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "72bc2237a45e"
+  },
+  {
+   "id": "vol_GOOGL",
+   "nombre": "GOOGL · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.6735,
+    "ic95": [
+     0.571,
+     0.7725
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "462282165790"
+  },
+  {
+   "id": "vol_QQQ",
+   "nombre": "QQQ · alta volatilidad (XGBoost)",
+   "familia": "clasificacion",
+   "metrica": {
+    "nombre": "AUC prueba",
+    "valor": 0.7775,
+    "ic95": [
+     0.6841,
+     0.8665
+    ]
+   },
+   "referencia": {
+    "nombre": "azar",
+    "valor": 0.5
+   },
+   "veredicto": "con señal en la prueba (IC sobre 0,50)",
+   "version": "e1567fb38df4"
+  },
+  {
+   "id": "volreg22_QQQ",
+   "nombre": "QQQ · volatilidad de las próximas 22 sesiones (XGBoost)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 8.3616,
+    "ic95": [
+     -12.7231,
+     27.4967
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "sin señal demostrada (el IC incluye 0)",
+   "version": "64b072479e42"
+  },
+  {
+   "id": "linreg22_QQQ",
+   "nombre": "QQQ · volatilidad de las próximas 22 sesiones (lineal)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 15.9309,
+    "ic95": [
+     2.4837,
+     29.6283
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "0af022a0912f"
+  },
+  {
+   "id": "volreg5_QQQ",
+   "nombre": "QQQ · volatilidad de las próximas 5 sesiones (XGBoost)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 23.5232,
+    "ic95": [
+     16.5753,
+     29.3334
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "9996cb98f8bd"
+  },
+  {
+   "id": "linreg5_QQQ",
+   "nombre": "QQQ · volatilidad de las próximas 5 sesiones (lineal)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 18.7698,
+    "ic95": [
+     15.6793,
+     21.4867
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "62d1daa620ad"
+  },
+  {
+   "id": "volreg22_BVN",
+   "nombre": "BVN · volatilidad de las próximas 22 sesiones (XGBoost)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 9.255,
+    "ic95": [
+     -8.837,
+     22.3872
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "sin señal demostrada (el IC incluye 0)",
+   "version": "18900ad19be0"
+  },
+  {
+   "id": "linreg22_BVN",
+   "nombre": "BVN · volatilidad de las próximas 22 sesiones (lineal)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 11.7576,
+    "ic95": [
+     -0.3044,
+     20.0911
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "sin señal demostrada (el IC incluye 0)",
+   "version": "2786d850991e"
+  },
+  {
+   "id": "volreg5_BVN",
+   "nombre": "BVN · volatilidad de las próximas 5 sesiones (XGBoost)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 20.3453,
+    "ic95": [
+     13.5503,
+     26.8806
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "c25b12453416"
+  },
+  {
+   "id": "linreg5_BVN",
+   "nombre": "BVN · volatilidad de las próximas 5 sesiones (lineal)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 22.8512,
+    "ic95": [
+     18.762,
+     26.0683
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "34bff502229c"
+  },
+  {
+   "id": "volreg22_TSLA",
+   "nombre": "TSLA · volatilidad de las próximas 22 sesiones (XGBoost)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 14.3377,
+    "ic95": [
+     1.0556,
+     25.3943
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "fd8c1048f517"
+  },
+  {
+   "id": "linreg22_TSLA",
+   "nombre": "TSLA · volatilidad de las próximas 22 sesiones (lineal)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 19.8452,
+    "ic95": [
+     9.5369,
+     29.9797
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "aaf22a98422f"
+  },
+  {
+   "id": "volreg5_TSLA",
+   "nombre": "TSLA · volatilidad de las próximas 5 sesiones (XGBoost)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 26.7603,
+    "ic95": [
+     21.0551,
+     32.3321
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "de6ee877028a"
+  },
+  {
+   "id": "linreg5_TSLA",
+   "nombre": "TSLA · volatilidad de las próximas 5 sesiones (lineal)",
+   "familia": "regresion",
+   "metrica": {
+    "nombre": "mejora del MAE % sobre persistencia",
+    "valor": 26.4337,
+    "ic95": [
+     22.2919,
+     31.1795
+    ]
+   },
+   "referencia": {
+    "nombre": "persistencia",
+    "valor": 0.0
+   },
+   "veredicto": "con señal frente a la persistencia (IC sobre 0)",
+   "version": "192b6270ec32"
+  },
+  {
+   "id": "maxsharpe_grupo",
+   "nombre": "Portafolio del Grupo E (10 activos) · máximo Sharpe, tope 30%",
+   "familia": "optimizacion",
+   "metrica": {
+    "nombre": "Sharpe fuera de muestra",
+    "valor": 0.9258
+   },
+   "referencia": {
+    "nombre": "1/N",
+    "valor": 1.0495
+   },
+   "veredicto": "sin señal demostrada: no supera a 1/N fuera de muestra",
+   "version": "2edfda2111cb"
+  },
+  {
+   "id": "maxsharpe_grupo_tope20",
+   "nombre": "Portafolio del Grupo E (10 activos) · máximo Sharpe, tope 20%",
+   "familia": "optimizacion",
+   "metrica": {
+    "nombre": "Sharpe fuera de muestra",
+    "valor": 1.0304
+   },
+   "referencia": {
+    "nombre": "1/N",
+    "valor": 1.0495
+   },
+   "veredicto": "sin señal demostrada: no supera a 1/N fuera de muestra",
+   "version": "c54f5723ae30"
+  },
+  {
+   "id": "maxsharpe_grupo_tope40",
+   "nombre": "Portafolio del Grupo E (10 activos) · máximo Sharpe, tope 40%",
+   "familia": "optimizacion",
+   "metrica": {
+    "nombre": "Sharpe fuera de muestra",
+    "valor": 0.8291
+   },
+   "referencia": {
+    "nombre": "1/N",
+    "valor": 1.0495
+   },
+   "veredicto": "sin señal demostrada: no supera a 1/N fuera de muestra",
+   "version": "1c17f9121197"
+  }
+ ],
+ "explicaciones": [
+  {
+   "id": "vol_FSM",
+   "familia": "clasificacion",
+   "nombre": "FSM · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.475843
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.142579
+    },
+    {
+     "variable": "vix",
+     "valor": 0.138914
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.071622
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.045908
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.03996
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.030579
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.027081
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vix",
+     "valor": 0.079917
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.066701
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.025335
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.015407
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.013747
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.010133
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.003734
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.002808
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.515806
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": -0.399962
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.039109
+    },
+    {
+     "grupo": "tendencia",
+     "valor": -0.048652
+    },
+    {
+     "grupo": "volumen",
+     "valor": -0.00465
+    }
+   ],
+   "locales": [
+    {
+     "activo": "FSM",
+     "fecha": "2026-11-19",
+     "base": -0.851105,
+     "salida": -0.749454,
+     "probabilidad": 0.3209,
+     "contribuciones": [
+      {
+       "variable": "vix",
+       "valor": 0.503007
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.324911
+      },
+      {
+       "variable": "rango_22",
+       "valor": -0.12421
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": 0.075557
+      },
+      {
+       "variable": "ret_22",
+       "valor": 0.042797
+      },
+      {
+       "variable": "vol_22",
+       "valor": -0.031539
+      },
+      {
+       "variable": "parkinson",
+       "valor": -0.023095
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.020417
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.0128
+      },
+      {
+       "variable": "d_volumen",
+       "valor": -0.00465
+      },
+      {
+       "variable": "ret_5",
+       "valor": -0.003688
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.0
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.1136,
+    "se_muestra": false,
+    "razones": [],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "volatilidad",
+     "valor": 0.093006
+    },
+    {
+     "grupo": "VIX",
+     "valor": 0.082986
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.029025
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.002588
+    },
+    {
+     "grupo": "volumen",
+     "valor": -5.7e-05
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 9.5e-07."
+  },
+  {
+   "id": "vol_BVN",
+   "familia": "clasificacion",
+   "nombre": "BVN · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.819001
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.493751
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.317495
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.117749
+    },
+    {
+     "variable": "vix",
+     "valor": 0.0814
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.030888
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.023098
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.008076
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vol_66",
+     "valor": 0.102915
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.013393
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.012605
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.007643
+    },
+    {
+     "variable": "vix",
+     "valor": 0.005224
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.001279
+    },
+    {
+     "variable": "rango_22",
+     "valor": -0.000774
+    },
+    {
+     "variable": "ret_5",
+     "valor": -0.0003
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.305859
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 0.208504
+    },
+    {
+     "grupo": "retornos",
+     "valor": -0.012875
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 1.470712
+    },
+    {
+     "grupo": "volumen",
+     "valor": -0.001243
+    }
+   ],
+   "locales": [
+    {
+     "activo": "BVN",
+     "fecha": "2026-11-19",
+     "base": -0.855033,
+     "salida": 1.115923,
+     "probabilidad": 0.7532,
+     "contribuciones": [
+      {
+       "variable": "dist_sma50",
+       "valor": 1.457789
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.168199
+      },
+      {
+       "variable": "vix",
+       "valor": 0.16047
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.145388
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.038616
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.012923
+      },
+      {
+       "variable": "ret_22",
+       "valor": -0.00759
+      },
+      {
+       "variable": "ret_1",
+       "valor": -0.006302
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.005303
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.003614
+      },
+      {
+       "variable": "d_volumen",
+       "valor": -0.001243
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.001017
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.1925,
+    "se_muestra": false,
+    "razones": [],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "volatilidad",
+     "valor": 0.173083
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.011701
+    },
+    {
+     "grupo": "VIX",
+     "valor": 0.006854
+    },
+    {
+     "grupo": "volumen",
+     "valor": 1.6e-05
+    },
+    {
+     "grupo": "retornos",
+     "valor": -0.000185
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 2.4e-06."
+  },
+  {
+   "id": "vol_SCCO",
+   "familia": "clasificacion",
+   "nombre": "SCCO · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vol_22",
+     "valor": 0.520505
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.332182
+    },
+    {
+     "variable": "vix",
+     "valor": 0.288511
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.28478
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.231554
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.078327
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.027494
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.023417
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vix",
+     "valor": 0.052981
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.037884
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": -0.019441
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.017854
+    },
+    {
+     "variable": "ret_22",
+     "valor": -0.011679
+    },
+    {
+     "variable": "vol_66",
+     "valor": -0.00661
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.001739
+    },
+    {
+     "variable": "rango_22",
+     "valor": -0.000273
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.962868
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 2.027177
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.031282
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.374109
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.0
+    }
+   ],
+   "locales": [
+    {
+     "activo": "SCCO",
+     "fecha": "2026-11-19",
+     "base": -0.850423,
+     "salida": 2.545014,
+     "probabilidad": 0.9272,
+     "contribuciones": [
+      {
+       "variable": "vix",
+       "valor": 0.863928
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.804298
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.73099
+      },
+      {
+       "variable": "vol_66",
+       "valor": 0.477103
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": 0.346602
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.09894
+      },
+      {
+       "variable": "ret_22",
+       "valor": 0.034334
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.027508
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.014787
+      },
+      {
+       "variable": "ret_5",
+       "valor": -0.003053
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.0
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.0
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.6802,
+    "se_muestra": false,
+    "razones": [],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "volatilidad",
+     "valor": 0.075152
+    },
+    {
+     "grupo": "VIX",
+     "valor": 0.055059
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.0
+    },
+    {
+     "grupo": "retornos",
+     "valor": -0.012095
+    },
+    {
+     "grupo": "tendencia",
+     "valor": -0.021277
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 1.1e-06."
+  },
+  {
+   "id": "vol_NVDA",
+   "familia": "clasificacion",
+   "nombre": "NVDA · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vol_22",
+     "valor": 0.416531
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.415172
+    },
+    {
+     "variable": "vix",
+     "valor": 0.217122
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.14424
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.111776
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.110336
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.069685
+    },
+    {
+     "variable": "ret_5",
+     "valor": 0.026653
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vol_22",
+     "valor": 0.027414
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.019726
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.017492
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.01334
+    },
+    {
+     "variable": "vix",
+     "valor": -0.010191
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.005164
+    },
+    {
+     "variable": "ret_5",
+     "valor": 0.002848
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.001144
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.919681
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 0.185461
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.265208
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.426627
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.001627
+    }
+   ],
+   "locales": [
+    {
+     "activo": "NVDA",
+     "fecha": "2026-11-19",
+     "base": -0.850097,
+     "salida": 0.948506,
+     "probabilidad": 0.7208,
+     "contribuciones": [
+      {
+       "variable": "vix",
+       "valor": 0.584394
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": 0.435783
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.335287
+      },
+      {
+       "variable": "ret_22",
+       "valor": 0.265046
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.210954
+      },
+      {
+       "variable": "vol_22",
+       "valor": -0.145998
+      },
+      {
+       "variable": "vol_66",
+       "valor": 0.112557
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.009389
+      },
+      {
+       "variable": "ret_5",
+       "valor": -0.009227
+      },
+      {
+       "variable": "rango_22",
+       "valor": -0.009157
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.007948
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.001627
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.3013,
+    "se_muestra": false,
+    "razones": [],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "volatilidad",
+     "valor": 0.109439
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.018832
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.006007
+    },
+    {
+     "grupo": "volumen",
+     "valor": 5.8e-05
+    },
+    {
+     "grupo": "VIX",
+     "valor": -0.00988
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 1.2e-06."
+  },
+  {
+   "id": "vol_VT",
+   "familia": "clasificacion",
+   "nombre": "VT · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vix",
+     "valor": 0.486144
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.233217
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.13288
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.12173
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.120793
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.104818
+    },
+    {
+     "variable": "ret_1",
+     "valor": 0.022391
+    },
+    {
+     "variable": "d_volumen",
+     "valor": 0.009423
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vix",
+     "valor": 0.125306
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.019644
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.009316
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.005344
+    },
+    {
+     "variable": "vol_66",
+     "valor": -0.003938
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.000881
+    },
+    {
+     "variable": "ret_1",
+     "valor": -0.000594
+    },
+    {
+     "variable": "vol_5",
+     "valor": -0.000573
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 1.503377
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 0.467144
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.069454
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.79195
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.007202
+    }
+   ],
+   "locales": [
+    {
+     "activo": "VT",
+     "fecha": "2026-11-19",
+     "base": -0.849368,
+     "salida": 1.989759,
+     "probabilidad": 0.8797,
+     "contribuciones": [
+      {
+       "variable": "vix",
+       "valor": 1.488616
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": 0.810539
+      },
+      {
+       "variable": "vol_66",
+       "valor": 0.28419
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.158521
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.035972
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.032442
+      },
+      {
+       "variable": "ret_22",
+       "valor": 0.018978
+      },
+      {
+       "variable": "rango_22",
+       "valor": -0.018589
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.014761
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.014504
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.008008
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.007202
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.777,
+    "se_muestra": true,
+    "razones": [
+     "vix",
+     "dist_sma50",
+     "vol_22"
+    ],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.130531
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 0.023902
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.023841
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.000326
+    },
+    {
+     "grupo": "volumen",
+     "valor": -0.000352
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 1.3e-06."
+  },
+  {
+   "id": "vol_SPY",
+   "familia": "clasificacion",
+   "nombre": "SPY · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vix",
+     "valor": 0.746699
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.21359
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.139598
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.134935
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.110374
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.110144
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.055346
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.015973
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vix",
+     "valor": 0.208465
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.014039
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.013444
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.007955
+    },
+    {
+     "variable": "vol_66",
+     "valor": -0.007877
+    },
+    {
+     "variable": "rango_22",
+     "valor": -0.003269
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.001996
+    },
+    {
+     "variable": "d_vix",
+     "valor": -0.000911
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 2.197286
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 0.634458
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.086218
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.411552
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.0
+    }
+   ],
+   "locales": [
+    {
+     "activo": "SPY",
+     "fecha": "2026-11-19",
+     "base": -0.849992,
+     "salida": 2.479521,
+     "probabilidad": 0.9227,
+     "contribuciones": [
+      {
+       "variable": "vix",
+       "valor": 2.145034
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.382828
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": 0.344919
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.156933
+      },
+      {
+       "variable": "vol_66",
+       "valor": 0.107151
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.066633
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.052252
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.049927
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.018934
+      },
+      {
+       "variable": "ret_22",
+       "valor": 0.017357
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.012454
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.0
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.8435,
+    "se_muestra": true,
+    "razones": [
+     "vol_22",
+     "vix",
+     "parkinson"
+    ],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.210529
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 0.014959
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.006873
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.0
+    },
+    {
+     "grupo": "tendencia",
+     "valor": -0.001851
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 1.2e-06."
+  },
+  {
+   "id": "vol_TSLA",
+   "familia": "clasificacion",
+   "nombre": "TSLA · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.462873
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.392483
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.209555
+    },
+    {
+     "variable": "vix",
+     "valor": 0.207655
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.158466
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.069937
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.043817
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.037919
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vol_66",
+     "valor": 0.054698
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.030497
+    },
+    {
+     "variable": "vix",
+     "valor": 0.027724
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.014296
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.012716
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": -0.004684
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.003658
+    },
+    {
+     "variable": "vol_5",
+     "valor": -0.001179
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.428123
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": -0.099394
+    },
+    {
+     "grupo": "retornos",
+     "valor": -0.025013
+    },
+    {
+     "grupo": "tendencia",
+     "valor": -0.071484
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.001426
+    }
+   ],
+   "locales": [
+    {
+     "activo": "TSLA",
+     "fecha": "2026-11-19",
+     "base": -0.850493,
+     "salida": -0.616836,
+     "probabilidad": 0.3505,
+     "contribuciones": [
+      {
+       "variable": "vol_66",
+       "valor": -0.449356
+      },
+      {
+       "variable": "vix",
+       "valor": 0.430458
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.399195
+      },
+      {
+       "variable": "parkinson",
+       "valor": -0.096935
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": -0.053579
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.047702
+      },
+      {
+       "variable": "ret_22",
+       "valor": -0.029897
+      },
+      {
+       "variable": "rango_22",
+       "valor": -0.017905
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.004884
+      },
+      {
+       "variable": "d_vix",
+       "valor": -0.002335
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.001426
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.0
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.2063,
+    "se_muestra": false,
+    "razones": [],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "volatilidad",
+     "valor": 0.144819
+    },
+    {
+     "grupo": "VIX",
+     "valor": 0.02955
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.005103
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.003692
+    },
+    {
+     "grupo": "volumen",
+     "valor": -2.1e-05
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 1.2e-06."
+  },
+  {
+   "id": "vol_B",
+   "familia": "clasificacion",
+   "nombre": "B · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.712211
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.442785
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.231202
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.17063
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.092561
+    },
+    {
+     "variable": "vix",
+     "valor": 0.054029
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.034828
+    },
+    {
+     "variable": "ret_5",
+     "valor": 0.005193
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vol_66",
+     "valor": 0.106321
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.034024
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.033802
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": -0.011344
+    },
+    {
+     "variable": "vix",
+     "valor": 0.004003
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.002916
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.000529
+    },
+    {
+     "variable": "ret_5",
+     "valor": -0.000436
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.265469
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 1.004075
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.000141
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.908215
+    },
+    {
+     "grupo": "volumen",
+     "valor": -0.001039
+    }
+   ],
+   "locales": [
+    {
+     "activo": "B",
+     "fecha": "2026-11-19",
+     "base": -0.85731,
+     "salida": 1.31955,
+     "probabilidad": 0.7891,
+     "contribuciones": [
+      {
+       "variable": "dist_sma50",
+       "valor": 0.90389
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.769541
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.343019
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.206943
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.136916
+      },
+      {
+       "variable": "vix",
+       "valor": 0.058526
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.028432
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.004325
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.002092
+      },
+      {
+       "variable": "ret_22",
+       "valor": -0.001077
+      },
+      {
+       "variable": "d_volumen",
+       "valor": -0.001039
+      },
+      {
+       "variable": "ret_1",
+       "valor": -0.000874
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.4848,
+    "se_muestra": false,
+    "razones": [],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "volatilidad",
+     "valor": 0.215706
+    },
+    {
+     "grupo": "VIX",
+     "valor": 0.0085
+    },
+    {
+     "grupo": "volumen",
+     "valor": 6e-06
+    },
+    {
+     "grupo": "retornos",
+     "valor": -0.000215
+    },
+    {
+     "grupo": "tendencia",
+     "valor": -0.015183
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 1.2e-06."
+  },
+  {
+   "id": "vol_GOOGL",
+   "familia": "clasificacion",
+   "nombre": "GOOGL · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vix",
+     "valor": 0.535577
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.263645
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.186509
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.150811
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.14044
+    },
+    {
+     "variable": "d_volumen",
+     "valor": 0.047102
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.038854
+    },
+    {
+     "variable": "ret_5",
+     "valor": 0.024842
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vix",
+     "valor": 0.08185
+    },
+    {
+     "variable": "vol_66",
+     "valor": -0.008905
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.005168
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.004922
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.004865
+    },
+    {
+     "variable": "d_volumen",
+     "valor": -0.001762
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.001539
+    },
+    {
+     "variable": "vol_5",
+     "valor": -0.001537
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 1.171716
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 1.198296
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.053332
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.243897
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.022281
+    }
+   ],
+   "locales": [
+    {
+     "activo": "GOOGL",
+     "fecha": "2026-11-19",
+     "base": -0.851812,
+     "salida": 1.83771,
+     "probabilidad": 0.8627,
+     "contribuciones": [
+      {
+       "variable": "vix",
+       "valor": 1.085889
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.771564
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": 0.250138
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.21441
+      },
+      {
+       "variable": "vol_66",
+       "valor": 0.210063
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.085828
+      },
+      {
+       "variable": "ret_22",
+       "valor": 0.077542
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.022281
+      },
+      {
+       "variable": "ret_5",
+       "valor": -0.019427
+      },
+      {
+       "variable": "rango_22",
+       "valor": -0.006241
+      },
+      {
+       "variable": "ret_1",
+       "valor": -0.004783
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.00226
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.79,
+    "se_muestra": true,
+    "razones": [
+     "vol_22",
+     "vix",
+     "parkinson"
+    ],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.084688
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.006126
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 0.004061
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.000318
+    },
+    {
+     "grupo": "volumen",
+     "valor": -0.001481
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 8.3e-07."
+  },
+  {
+   "id": "vol_QQQ",
+   "familia": "clasificacion",
+   "nombre": "QQQ · alta volatilidad (XGBoost)",
+   "unidades": "log-odds",
+   "global": [
+    {
+     "variable": "vix",
+     "valor": 0.653144
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.46602
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.183085
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.179023
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.086589
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.083881
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.069183
+    },
+    {
+     "variable": "ret_1",
+     "valor": 0.029427
+    }
+   ],
+   "permutacion": [
+    {
+     "variable": "vix",
+     "valor": 0.138123
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.075782
+    },
+    {
+     "variable": "vol_66",
+     "valor": -0.004948
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.004421
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.003839
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": -0.003336
+    },
+    {
+     "variable": "ret_22",
+     "valor": -0.00144
+    },
+    {
+     "variable": "ret_1",
+     "valor": 0.000728
+    }
+   ],
+   "grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 1.851386
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 1.189476
+    },
+    {
+     "grupo": "retornos",
+     "valor": 0.028625
+    },
+    {
+     "grupo": "tendencia",
+     "valor": 0.145188
+    },
+    {
+     "grupo": "volumen",
+     "valor": 0.014177
+    }
+   ],
+   "locales": [
+    {
+     "activo": "QQQ",
+     "fecha": "2026-11-19",
+     "base": -0.85369,
+     "salida": 2.375163,
+     "probabilidad": 0.9149,
+     "contribuciones": [
+      {
+       "variable": "vix",
+       "valor": 1.850138
+      },
+      {
+       "variable": "parkinson",
+       "valor": 1.320885
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.229221
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.101292
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.074338
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.071034
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": 0.07085
+      },
+      {
+       "variable": "ret_22",
+       "valor": -0.042409
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.014177
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.003481
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.001248
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.0
+      }
+     ]
+    }
+   ],
+   "lime": {
+    "r2": 0.8014,
+    "se_muestra": true,
+    "razones": [
+     "vol_66",
+     "vix",
+     "parkinson"
+    ],
+    "puerta": "R2>=0.7 y top-3>=90%"
+   },
+   "permutacion_grupos": [
+    {
+     "grupo": "VIX",
+     "valor": 0.136997
+    },
+    {
+     "grupo": "volatilidad",
+     "valor": 0.068459
+    },
+    {
+     "grupo": "volumen",
+     "valor": 2.4e-05
+    },
+    {
+     "grupo": "retornos",
+     "valor": -0.000358
+    },
+    {
+     "grupo": "tendencia",
+     "valor": -0.002775
+    }
+   ],
+   "nota": "Aditividad TreeSHAP: error máximo en la prueba 1.7e-06."
+  },
+  {
+   "id": "volreg22_QQQ",
+   "familia": "regresion",
+   "nombre": "QQQ · volatilidad de las próximas 22 sesiones (XGBoost)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_22",
+     "valor": 0.121741
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.113349
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.087304
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.087056
+    },
+    {
+     "variable": "vix",
+     "valor": 0.072115
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.031676
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.030035
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.024373
+    }
+   ],
+   "locales": [
+    {
+     "activo": "QQQ",
+     "fecha": "2026-11-19",
+     "base": 1.076406,
+     "salida": 2.45891,
+     "contribuciones": [
+      {
+       "variable": "vol_22",
+       "valor": 0.714751
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.264619
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.242298
+      },
+      {
+       "variable": "vix",
+       "valor": 0.16394
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.060225
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.056058
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.055083
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": -0.038202
+      },
+      {
+       "variable": "ret_22",
+       "valor": -0.034551
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.027956
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.027687
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.008717
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_22). Retorno a 22 sesiones: R² -0.30 (no usar sus explicaciones). Aditividad: 2.4e-06."
+  },
+  {
+   "id": "linreg22_QQQ",
+   "familia": "regresion",
+   "nombre": "QQQ · volatilidad de las próximas 22 sesiones (lineal)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_5",
+     "valor": 0.135228
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.101595
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.017364
+    }
+   ],
+   "locales": [
+    {
+     "activo": "QQQ",
+     "fecha": "2026-11-19",
+     "base": 1.07611,
+     "salida": 1.422446,
+     "contribuciones": [
+      {
+       "variable": "vol_22",
+       "valor": 0.303704
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.06218
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.019547
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_22). Retorno a 22 sesiones: R² -0.30 (no usar sus explicaciones). Aditividad: 4.4e-16."
+  },
+  {
+   "id": "volreg5_QQQ",
+   "familia": "regresion",
+   "nombre": "QQQ · volatilidad de las próximas 5 sesiones (XGBoost)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vix",
+     "valor": 0.152381
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.10496
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.08687
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.06261
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.055662
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.041743
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.027518
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.022915
+    }
+   ],
+   "locales": [
+    {
+     "activo": "QQQ",
+     "fecha": "2026-11-19",
+     "base": 1.000925,
+     "salida": 2.718473,
+     "contribuciones": [
+      {
+       "variable": "d_vix",
+       "valor": 0.446792
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.369552
+      },
+      {
+       "variable": "vix",
+       "valor": 0.329622
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.305805
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.155923
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.105775
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.091355
+      },
+      {
+       "variable": "ret_22",
+       "valor": 0.078182
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": 0.045338
+      },
+      {
+       "variable": "vol_66",
+       "valor": 0.028814
+      },
+      {
+       "variable": "ret_1",
+       "valor": -0.016761
+      },
+      {
+       "variable": "ret_5",
+       "valor": -0.0113
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_5). Retorno a 22 sesiones: R² -0.30 (no usar sus explicaciones). Aditividad: 3.8e-06."
+  },
+  {
+   "id": "linreg5_QQQ",
+   "familia": "regresion",
+   "nombre": "QQQ · volatilidad de las próximas 5 sesiones (lineal)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_5",
+     "valor": 0.219093
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.103715
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.002243
+    }
+   ],
+   "locales": [
+    {
+     "activo": "QQQ",
+     "fecha": "2026-11-19",
+     "base": 1.001603,
+     "salida": 1.40986,
+     "contribuciones": [
+      {
+       "variable": "vol_22",
+       "valor": 0.31004
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.100742
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.002525
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_5). Retorno a 22 sesiones: R² -0.30 (no usar sus explicaciones). Aditividad: 8.9e-16."
+  },
+  {
+   "id": "volreg22_BVN",
+   "familia": "regresion",
+   "nombre": "BVN · volatilidad de las próximas 22 sesiones (XGBoost)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "dist_sma50",
+     "valor": 0.304191
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.187053
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.159805
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.153436
+    },
+    {
+     "variable": "vix",
+     "valor": 0.079425
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.041088
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.036568
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.034098
+    }
+   ],
+   "locales": [
+    {
+     "activo": "BVN",
+     "fecha": "2026-11-19",
+     "base": 2.760861,
+     "salida": 5.187234,
+     "contribuciones": [
+      {
+       "variable": "dist_sma50",
+       "valor": 1.441699
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.410073
+      },
+      {
+       "variable": "vix",
+       "valor": 0.371111
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.194221
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.119915
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.052077
+      },
+      {
+       "variable": "ret_22",
+       "valor": -0.045875
+      },
+      {
+       "variable": "rango_22",
+       "valor": -0.033659
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.033368
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.021392
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.019658
+      },
+      {
+       "variable": "ret_1",
+       "valor": -0.010667
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_22). Retorno a 22 sesiones: R² -0.56 (no usar sus explicaciones). Aditividad: 3.3e-06."
+  },
+  {
+   "id": "linreg22_BVN",
+   "familia": "regresion",
+   "nombre": "BVN · volatilidad de las próximas 22 sesiones (lineal)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_22",
+     "valor": 0.211594
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.133361
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.107142
+    }
+   ],
+   "locales": [
+    {
+     "activo": "BVN",
+     "fecha": "2026-11-19",
+     "base": 2.761447,
+     "salida": 2.89099,
+     "contribuciones": [
+      {
+       "variable": "vol_22",
+       "valor": 0.188039
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.047765
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.010732
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_22). Retorno a 22 sesiones: R² -0.56 (no usar sus explicaciones). Aditividad: 8.9e-16."
+  },
+  {
+   "id": "volreg5_BVN",
+   "familia": "regresion",
+   "nombre": "BVN · volatilidad de las próximas 5 sesiones (XGBoost)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.224467
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.189286
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.112265
+    },
+    {
+     "variable": "vix",
+     "valor": 0.111518
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.096206
+    },
+    {
+     "variable": "ret_5",
+     "valor": 0.074094
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.054804
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.04175
+    }
+   ],
+   "locales": [
+    {
+     "activo": "BVN",
+     "fecha": "2026-11-19",
+     "base": 2.594462,
+     "salida": 6.139708,
+     "contribuciones": [
+      {
+       "variable": "dist_sma50",
+       "valor": 1.116136
+      },
+      {
+       "variable": "ret_5",
+       "valor": 0.721078
+      },
+      {
+       "variable": "d_vix",
+       "valor": 0.670763
+      },
+      {
+       "variable": "ret_22",
+       "valor": 0.400553
+      },
+      {
+       "variable": "vix",
+       "valor": 0.275794
+      },
+      {
+       "variable": "parkinson",
+       "valor": 0.222314
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.179992
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.130114
+      },
+      {
+       "variable": "ret_1",
+       "valor": -0.053913
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.046163
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.044347
+      },
+      {
+       "variable": "d_volumen",
+       "valor": -0.027076
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_5). Retorno a 22 sesiones: R² -0.56 (no usar sus explicaciones). Aditividad: 3.8e-06."
+  },
+  {
+   "id": "linreg5_BVN",
+   "familia": "regresion",
+   "nombre": "BVN · volatilidad de las próximas 5 sesiones (lineal)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_5",
+     "valor": 0.226906
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.187072
+    },
+    {
+     "variable": "vol_66",
+     "valor": 0.160683
+    }
+   ],
+   "locales": [
+    {
+     "activo": "BVN",
+     "fecha": "2026-11-19",
+     "base": 2.595809,
+     "salida": 2.64797,
+     "contribuciones": [
+      {
+       "variable": "vol_22",
+       "valor": 0.166248
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.101157
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.01293
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_5). Retorno a 22 sesiones: R² -0.56 (no usar sus explicaciones). Aditividad: 8.9e-16."
+  },
+  {
+   "id": "volreg22_TSLA",
+   "familia": "regresion",
+   "nombre": "TSLA · volatilidad de las próximas 22 sesiones (XGBoost)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.320057
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.293502
+    },
+    {
+     "variable": "vix",
+     "valor": 0.172039
+    },
+    {
+     "variable": "rango_22",
+     "valor": 0.154579
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.138374
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.132659
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.09382
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.057402
+    }
+   ],
+   "locales": [
+    {
+     "activo": "TSLA",
+     "fecha": "2026-11-19",
+     "base": 3.214113,
+     "salida": 3.267412,
+     "contribuciones": [
+      {
+       "variable": "d_vix",
+       "valor": 0.213462
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.19171
+      },
+      {
+       "variable": "vix",
+       "valor": 0.136811
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": -0.135539
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.09643
+      },
+      {
+       "variable": "ret_22",
+       "valor": -0.052832
+      },
+      {
+       "variable": "parkinson",
+       "valor": -0.039412
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.021908
+      },
+      {
+       "variable": "rango_22",
+       "valor": -0.013181
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.011833
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.005966
+      },
+      {
+       "variable": "ret_5",
+       "valor": -0.000436
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_22). Retorno a 22 sesiones: R² -0.40 (no usar sus explicaciones). Aditividad: 5.7e-06."
+  },
+  {
+   "id": "linreg22_TSLA",
+   "familia": "regresion",
+   "nombre": "TSLA · volatilidad de las próximas 22 sesiones (lineal)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.208571
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.183478
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.064702
+    }
+   ],
+   "locales": [
+    {
+     "activo": "TSLA",
+     "fecha": "2026-11-19",
+     "base": 3.211714,
+     "salida": 3.145577,
+     "contribuciones": [
+      {
+       "variable": "vol_22",
+       "valor": 0.101914
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.099235
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.068816
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_22). Retorno a 22 sesiones: R² -0.40 (no usar sus explicaciones). Aditividad: 8.9e-16."
+  },
+  {
+   "id": "volreg5_TSLA",
+   "familia": "regresion",
+   "nombre": "TSLA · volatilidad de las próximas 5 sesiones (XGBoost)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.375188
+    },
+    {
+     "variable": "ret_22",
+     "valor": 0.290154
+    },
+    {
+     "variable": "parkinson",
+     "valor": 0.175514
+    },
+    {
+     "variable": "dist_sma50",
+     "valor": 0.158397
+    },
+    {
+     "variable": "vix",
+     "valor": 0.144488
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.136103
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.100533
+    },
+    {
+     "variable": "d_vix",
+     "valor": 0.070728
+    }
+   ],
+   "locales": [
+    {
+     "activo": "TSLA",
+     "fecha": "2026-11-19",
+     "base": 2.954126,
+     "salida": 3.112695,
+     "contribuciones": [
+      {
+       "variable": "d_vix",
+       "valor": 0.645238
+      },
+      {
+       "variable": "vol_66",
+       "valor": -0.286036
+      },
+      {
+       "variable": "vix",
+       "valor": 0.279946
+      },
+      {
+       "variable": "ret_22",
+       "valor": -0.216314
+      },
+      {
+       "variable": "vol_22",
+       "valor": -0.186925
+      },
+      {
+       "variable": "parkinson",
+       "valor": -0.185402
+      },
+      {
+       "variable": "dist_sma50",
+       "valor": -0.152544
+      },
+      {
+       "variable": "vol_5",
+       "valor": 0.128892
+      },
+      {
+       "variable": "ret_1",
+       "valor": 0.083359
+      },
+      {
+       "variable": "rango_22",
+       "valor": 0.051376
+      },
+      {
+       "variable": "ret_5",
+       "valor": -0.0387
+      },
+      {
+       "variable": "d_volumen",
+       "valor": 0.035682
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_5). Retorno a 22 sesiones: R² -0.40 (no usar sus explicaciones). Aditividad: 7.6e-06."
+  },
+  {
+   "id": "linreg5_TSLA",
+   "familia": "regresion",
+   "nombre": "TSLA · volatilidad de las próximas 5 sesiones (lineal)",
+   "unidades": "% diario",
+   "global": [
+    {
+     "variable": "vol_66",
+     "valor": 0.251382
+    },
+    {
+     "variable": "vol_22",
+     "valor": 0.146965
+    },
+    {
+     "variable": "vol_5",
+     "valor": 0.073124
+    }
+   ],
+   "locales": [
+    {
+     "activo": "TSLA",
+     "fecha": "2026-11-19",
+     "base": 2.953358,
+     "salida": 2.837614,
+     "contribuciones": [
+      {
+       "variable": "vol_66",
+       "valor": -0.119603
+      },
+      {
+       "variable": "vol_22",
+       "valor": 0.081633
+      },
+      {
+       "variable": "vol_5",
+       "valor": -0.077773
+      }
+     ]
+    }
+   ],
+   "nota": "Referencia: persistencia (vol_5). Retorno a 22 sesiones: R² -0.40 (no usar sus explicaciones). Aditividad: 8.9e-16."
+  }
+ ],
+ "optimizacion": [
+  {
+   "id": "maxsharpe_grupo",
+   "nombre": "Portafolio del Grupo E · máximo Sharpe (tope 30%)",
+   "ventana": "756 sesiones",
+   "sharpe": 1.3991,
+   "valor_juego": 1.3991,
+   "valor_juego_menor_vol": 0.406432,
+   "retorno_pct": 30.717,
+   "volatilidad_pct": 21.9547,
+   "activos": [
+    {
+     "activo": "FSM",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.098107,
+     "shapley_menor_vol": -0.002994,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    },
+    {
+     "activo": "BVN",
+     "peso_pct": 15.8057,
+     "contrib_riesgo_pp": 4.70026,
+     "contrib_retorno_pp": 6.5758,
+     "shapley_sharpe": 0.177629,
+     "shapley_menor_vol": 0.020232,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    },
+    {
+     "activo": "SCCO",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.098501,
+     "shapley_menor_vol": 0.017418,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    },
+    {
+     "activo": "NVDA",
+     "peso_pct": 16.7243,
+     "contrib_riesgo_pp": 5.65569,
+     "contrib_retorno_pp": 7.91253,
+     "shapley_sharpe": 0.217671,
+     "shapley_menor_vol": 0.016286,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    },
+    {
+     "activo": "VT",
+     "peso_pct": 4.7539,
+     "contrib_riesgo_pp": 0.57335,
+     "contrib_retorno_pp": 0.80206,
+     "shapley_sharpe": 0.155083,
+     "shapley_menor_vol": 0.096502,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    },
+    {
+     "activo": "SPY",
+     "peso_pct": 30.0,
+     "contrib_riesgo_pp": 3.82955,
+     "contrib_retorno_pp": 5.35965,
+     "shapley_sharpe": 0.166177,
+     "shapley_menor_vol": 0.095092,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    },
+    {
+     "activo": "TSLA",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.040351,
+     "shapley_menor_vol": -0.004018,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 22.63
+    },
+    {
+     "activo": "B",
+     "peso_pct": 12.4505,
+     "contrib_riesgo_pp": 3.1189,
+     "contrib_retorno_pp": 4.36338,
+     "shapley_sharpe": 0.145512,
+     "shapley_menor_vol": 0.032292,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    },
+    {
+     "activo": "GOOGL",
+     "peso_pct": 20.2656,
+     "contrib_riesgo_pp": 4.07693,
+     "contrib_retorno_pp": 5.70359,
+     "shapley_sharpe": 0.178203,
+     "shapley_menor_vol": 0.059143,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    },
+    {
+     "activo": "QQQ",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.121874,
+     "shapley_menor_vol": 0.076478,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 30.0
+    }
+   ],
+   "definicion_shapley": "v(S) = Sharpe máximo al optimizar solo los activos de S.",
+   "definicion_shapley_menor_vol": "v(S) = volatilidad del activo más volátil menos la volatilidad mínima alcanzable con S; v(vacío)=0.",
+   "origen_mu": "media histórica anualizada de 756 sesiones (no usa pronósticos ni CAPM)",
+   "fuera_de_muestra": [
+    {
+     "cartera": "Máximo Sharpe",
+     "Sharpe en la estimación": 1.7284,
+     "Sharpe fuera": 0.9258
+    },
+    {
+     "cartera": "1/N",
+     "Sharpe en la estimación": 1.1356,
+     "Sharpe fuera": 1.0495
+    }
+   ]
+  },
+  {
+   "id": "maxsharpe_grupo_tope20",
+   "nombre": "Portafolio del Grupo E · máximo Sharpe (tope 20%)",
+   "ventana": "756 sesiones",
+   "sharpe": 1.3979,
+   "valor_juego": 1.3979,
+   "valor_juego_menor_vol": 0.389192,
+   "retorno_pct": 30.772,
+   "volatilidad_pct": 22.0126,
+   "activos": [
+    {
+     "activo": "FSM",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.096534,
+     "shapley_menor_vol": -0.006878,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "BVN",
+     "peso_pct": 15.7634,
+     "contrib_riesgo_pp": 4.71398,
+     "contrib_retorno_pp": 6.55822,
+     "shapley_sharpe": 0.177144,
+     "shapley_menor_vol": 0.019523,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "SCCO",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.096147,
+     "shapley_menor_vol": 0.015309,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "NVDA",
+     "peso_pct": 17.3799,
+     "contrib_riesgo_pp": 5.90697,
+     "contrib_retorno_pp": 8.22269,
+     "shapley_sharpe": 0.225038,
+     "shapley_menor_vol": 0.015604,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "VT",
+     "peso_pct": 14.4327,
+     "contrib_riesgo_pp": 1.76258,
+     "contrib_retorno_pp": 2.43505,
+     "shapley_sharpe": 0.157594,
+     "shapley_menor_vol": 0.092189,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "SPY",
+     "peso_pct": 20.0,
+     "contrib_riesgo_pp": 2.51323,
+     "contrib_retorno_pp": 3.5731,
+     "shapley_sharpe": 0.167315,
+     "shapley_menor_vol": 0.091233,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "TSLA",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.029098,
+     "shapley_menor_vol": -0.006849,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "B",
+     "peso_pct": 12.424,
+     "contrib_riesgo_pp": 3.13247,
+     "contrib_retorno_pp": 4.35407,
+     "shapley_sharpe": 0.145599,
+     "shapley_menor_vol": 0.032091,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "GOOGL",
+     "peso_pct": 20.0,
+     "contrib_riesgo_pp": 3.9834,
+     "contrib_retorno_pp": 5.62885,
+     "shapley_sharpe": 0.180603,
+     "shapley_menor_vol": 0.061595,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    },
+    {
+     "activo": "QQQ",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.122852,
+     "shapley_menor_vol": 0.075375,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.0
+    }
+   ],
+   "definicion_shapley": "v(S) = Sharpe máximo al optimizar solo los activos de S.",
+   "definicion_shapley_menor_vol": "v(S) = volatilidad del activo más volátil menos la volatilidad mínima alcanzable con S; v(vacío)=0.",
+   "origen_mu": "media histórica anualizada de 756 sesiones (no usa pronósticos ni CAPM)",
+   "fuera_de_muestra": [
+    {
+     "cartera": "Máximo Sharpe",
+     "Sharpe en la estimación": 1.614,
+     "Sharpe fuera": 1.0304
+    },
+    {
+     "cartera": "1/N",
+     "Sharpe en la estimación": 1.1356,
+     "Sharpe fuera": 1.0495
+    }
+   ]
+  },
+  {
+   "id": "maxsharpe_grupo_tope40",
+   "nombre": "Portafolio del Grupo E · máximo Sharpe (tope 40%)",
+   "ventana": "756 sesiones",
+   "sharpe": 1.3991,
+   "valor_juego": 1.3991,
+   "valor_juego_menor_vol": 0.415791,
+   "retorno_pct": 30.713,
+   "volatilidad_pct": 21.9518,
+   "activos": [
+    {
+     "activo": "FSM",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.099915,
+     "shapley_menor_vol": -0.000399,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 37.93
+    },
+    {
+     "activo": "BVN",
+     "peso_pct": 15.8059,
+     "contrib_riesgo_pp": 4.7,
+     "contrib_retorno_pp": 6.57586,
+     "shapley_sharpe": 0.177487,
+     "shapley_menor_vol": 0.020698,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 39.84
+    },
+    {
+     "activo": "SCCO",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.099093,
+     "shapley_menor_vol": 0.018573,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 34.76
+    },
+    {
+     "activo": "NVDA",
+     "peso_pct": 16.7118,
+     "contrib_riesgo_pp": 5.65118,
+     "contrib_retorno_pp": 7.90659,
+     "shapley_sharpe": 0.210795,
+     "shapley_menor_vol": 0.016714,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 40.0
+    },
+    {
+     "activo": "VT",
+     "peso_pct": 4.6053,
+     "contrib_riesgo_pp": 0.55536,
+     "contrib_retorno_pp": 0.777,
+     "shapley_sharpe": 0.155883,
+     "shapley_menor_vol": 0.100019,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 40.0
+    },
+    {
+     "activo": "SPY",
+     "peso_pct": 30.178,
+     "contrib_riesgo_pp": 3.8535,
+     "contrib_retorno_pp": 5.39146,
+     "shapley_sharpe": 0.168752,
+     "shapley_menor_vol": 0.097867,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 40.0
+    },
+    {
+     "activo": "TSLA",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.04731,
+     "shapley_menor_vol": -0.001816,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 20.38
+    },
+    {
+     "activo": "B",
+     "peso_pct": 12.4491,
+     "contrib_riesgo_pp": 3.11831,
+     "contrib_retorno_pp": 4.36286,
+     "shapley_sharpe": 0.14503,
+     "shapley_menor_vol": 0.032038,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 40.0
+    },
+    {
+     "activo": "GOOGL",
+     "peso_pct": 20.2499,
+     "contrib_riesgo_pp": 4.07344,
+     "contrib_retorno_pp": 5.69919,
+     "shapley_sharpe": 0.174258,
+     "shapley_menor_vol": 0.056672,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 40.0
+    },
+    {
+     "activo": "QQQ",
+     "peso_pct": 0.0,
+     "contrib_riesgo_pp": 0.0,
+     "contrib_retorno_pp": 0.0,
+     "shapley_sharpe": 0.120587,
+     "shapley_menor_vol": 0.075426,
+     "p5_peso_pct": 0.0,
+     "p95_peso_pct": 40.0
+    }
+   ],
+   "definicion_shapley": "v(S) = Sharpe máximo al optimizar solo los activos de S.",
+   "definicion_shapley_menor_vol": "v(S) = volatilidad del activo más volátil menos la volatilidad mínima alcanzable con S; v(vacío)=0.",
+   "origen_mu": "media histórica anualizada de 756 sesiones (no usa pronósticos ni CAPM)",
+   "fuera_de_muestra": [
+    {
+     "cartera": "Máximo Sharpe",
+     "Sharpe en la estimación": 1.7704,
+     "Sharpe fuera": 0.8291
+    },
+    {
+     "cartera": "1/N",
+     "Sharpe en la estimación": 1.1356,
+     "Sharpe fuera": 1.0495
+    }
+   ]
+  }
+ ],
+ "monitoreo": {
+  "estado": "VERDE",
+  "regla": "ROJO: >=3 variables sobre su p90 calibrado o habilidad Brier <= 0 en el último trimestre etiquetado; ÁMBAR: 1-2; VERDE: 0",
+  "activo": "QQQ",
+  "activos": {
+   "QQQ": {
+    "estado": "VERDE",
+    "variables": [
+     {
+      "variable": "ret_1",
+      "psi_63": 0.2121,
+      "umbral": 0.5721,
+      "alarma": false
+     },
+     {
+      "variable": "ret_5",
+      "psi_63": 0.4069,
+      "umbral": 1.1047,
+      "alarma": false
+     },
+     {
+      "variable": "ret_22",
+      "psi_63": 0.484,
+      "umbral": 2.66,
+      "alarma": false
+     },
+     {
+      "variable": "vol_5",
+      "psi_63": 0.5157,
+      "umbral": 1.8157,
+      "alarma": false
+     },
+     {
+      "variable": "vol_22",
+      "psi_63": 2.3097,
+      "umbral": 4.8352,
+      "alarma": false
+     },
+     {
+      "variable": "vol_66",
+      "psi_63": 5.6975,
+      "umbral": 6.2752,
+      "alarma": false
+     },
+     {
+      "variable": "vix",
+      "psi_63": 2.5506,
+      "umbral": 5.9255,
+      "alarma": false
+     },
+     {
+      "variable": "d_vix",
+      "psi_63": 0.1629,
+      "umbral": 0.8901,
+      "alarma": false
+     },
+     {
+      "variable": "parkinson",
+      "psi_63": 1.0003,
+      "umbral": 4.1375,
+      "alarma": false
+     },
+     {
+      "variable": "dist_sma50",
+      "psi_63": 1.1936,
+      "umbral": 3.903,
+      "alarma": false
+     },
+     {
+      "variable": "rango_22",
+      "psi_63": 0.6425,
+      "umbral": 1.5917,
+      "alarma": false
+     },
+     {
+      "variable": "d_volumen",
+      "psi_63": 0.3035,
+      "umbral": 0.3438,
+      "alarma": false
+     }
+    ],
+    "trimestres": [
+     {
+      "trimestre": "2022Q2",
+      "sesiones": 37,
+      "variables_en_alarma": 9,
+      "habilidad_brier": 0.9635,
+      "auc": null
+     },
+     {
+      "trimestre": "2022Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 5,
+      "habilidad_brier": 0.82,
+      "auc": null
+     },
+     {
+      "trimestre": "2022Q4",
+      "sesiones": 63,
+      "variables_en_alarma": 6,
+      "habilidad_brier": 0.8109,
+      "auc": null
+     },
+     {
+      "trimestre": "2023Q1",
+      "sesiones": 62,
+      "variables_en_alarma": 4,
+      "habilidad_brier": 0.204,
+      "auc": 0.2301
+     },
+     {
+      "trimestre": "2023Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 3,
+      "habilidad_brier": -0.4363,
+      "auc": 0.6102
+     },
+     {
+      "trimestre": "2023Q3",
+      "sesiones": 63,
+      "variables_en_alarma": 4,
+      "habilidad_brier": 0.2214,
+      "auc": 0.7544
+     },
+     {
+      "trimestre": "2023Q4",
+      "sesiones": 63,
+      "variables_en_alarma": 2,
+      "habilidad_brier": 0.228,
+      "auc": 0.8836
+     },
+     {
+      "trimestre": "2024Q1",
+      "sesiones": 61,
+      "variables_en_alarma": 3,
+      "habilidad_brier": 0.5749,
+      "auc": null
+     },
+     {
+      "trimestre": "2024Q2",
+      "sesiones": 63,
+      "variables_en_alarma": 0,
+      "habilidad_brier": -0.0308,
+      "auc": 0.4369
+     },
+     {
+      "trimestre": "2024Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": 0.038,
+      "auc": 0.5523
+     },
+     {
+      "trimestre": "2024Q4",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": -0.2868,
+      "auc": 0.2629
+     },
+     {
+      "trimestre": "2025Q1",
+      "sesiones": 60,
+      "variables_en_alarma": 3,
+      "habilidad_brier": 0.3022,
+      "auc": 0.717
+     },
+     {
+      "trimestre": "2025Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 1,
+      "habilidad_brier": 0.5255,
+      "auc": 0.981
+     },
+     {
+      "trimestre": "2025Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 1,
+      "habilidad_brier": 0.6252,
+      "auc": 0.0317
+     },
+     {
+      "trimestre": "2025Q4",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": -0.2522,
+      "auc": 0.4872
+     },
+     {
+      "trimestre": "2026Q1",
+      "sesiones": 61,
+      "variables_en_alarma": 2,
+      "habilidad_brier": 0.2305,
+      "auc": 0.8171
+     },
+     {
+      "trimestre": "2026Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 1,
+      "habilidad_brier": 0.1444,
+      "auc": 0.3924
+     },
+     {
+      "trimestre": "2026Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": 0.012,
+      "auc": 0.8318
+     }
+    ],
+    "falsas_alarmas": [
+     "2022Q2",
+     "2022Q3",
+     "2022Q4",
+     "2023Q1",
+     "2023Q3",
+     "2023Q4",
+     "2024Q1",
+     "2025Q1",
+     "2025Q2",
+     "2025Q3",
+     "2026Q1",
+     "2026Q2"
+    ],
+    "degradaciones_sin_alarma": [
+     "2024Q2",
+     "2024Q4",
+     "2025Q4"
+    ]
+   },
+   "BVN": {
+    "estado": "ROJO",
+    "variables": [
+     {
+      "variable": "ret_1",
+      "psi_63": 0.2078,
+      "umbral": 0.9244,
+      "alarma": false
+     },
+     {
+      "variable": "ret_5",
+      "psi_63": 0.2848,
+      "umbral": 1.0389,
+      "alarma": false
+     },
+     {
+      "variable": "ret_22",
+      "psi_63": 0.4364,
+      "umbral": 3.1147,
+      "alarma": false
+     },
+     {
+      "variable": "vol_5",
+      "psi_63": 0.4349,
+      "umbral": 2.7855,
+      "alarma": false
+     },
+     {
+      "variable": "vol_22",
+      "psi_63": 3.9971,
+      "umbral": 6.0479,
+      "alarma": false
+     },
+     {
+      "variable": "vol_66",
+      "psi_63": 5.4036,
+      "umbral": 6.9635,
+      "alarma": false
+     },
+     {
+      "variable": "vix",
+      "psi_63": 2.5506,
+      "umbral": 5.9255,
+      "alarma": false
+     },
+     {
+      "variable": "d_vix",
+      "psi_63": 0.1629,
+      "umbral": 0.8901,
+      "alarma": false
+     },
+     {
+      "variable": "parkinson",
+      "psi_63": 2.3245,
+      "umbral": 4.0844,
+      "alarma": false
+     },
+     {
+      "variable": "dist_sma50",
+      "psi_63": 0.3853,
+      "umbral": 4.1284,
+      "alarma": false
+     },
+     {
+      "variable": "rango_22",
+      "psi_63": 0.6087,
+      "umbral": 1.9033,
+      "alarma": false
+     },
+     {
+      "variable": "d_volumen",
+      "psi_63": 0.168,
+      "umbral": 0.3271,
+      "alarma": false
+     }
+    ],
+    "trimestres": [
+     {
+      "trimestre": "2022Q2",
+      "sesiones": 37,
+      "variables_en_alarma": 3,
+      "habilidad_brier": 0.3554,
+      "auc": 0.3016
+     },
+     {
+      "trimestre": "2022Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": 0.2333,
+      "auc": 0.2107
+     },
+     {
+      "trimestre": "2022Q4",
+      "sesiones": 63,
+      "variables_en_alarma": 1,
+      "habilidad_brier": -0.1748,
+      "auc": 0.296
+     },
+     {
+      "trimestre": "2023Q1",
+      "sesiones": 62,
+      "variables_en_alarma": 0,
+      "habilidad_brier": 0.6824,
+      "auc": null
+     },
+     {
+      "trimestre": "2023Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 1,
+      "habilidad_brier": 0.7634,
+      "auc": null
+     },
+     {
+      "trimestre": "2023Q3",
+      "sesiones": 63,
+      "variables_en_alarma": 4,
+      "habilidad_brier": 0.9751,
+      "auc": null
+     },
+     {
+      "trimestre": "2023Q4",
+      "sesiones": 63,
+      "variables_en_alarma": 1,
+      "habilidad_brier": -0.7933,
+      "auc": 0.0499
+     },
+     {
+      "trimestre": "2024Q1",
+      "sesiones": 61,
+      "variables_en_alarma": 5,
+      "habilidad_brier": -0.7201,
+      "auc": null
+     },
+     {
+      "trimestre": "2024Q2",
+      "sesiones": 63,
+      "variables_en_alarma": 1,
+      "habilidad_brier": 0.9708,
+      "auc": null
+     },
+     {
+      "trimestre": "2024Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 1,
+      "habilidad_brier": 0.508,
+      "auc": null
+     },
+     {
+      "trimestre": "2024Q4",
+      "sesiones": 64,
+      "variables_en_alarma": 2,
+      "habilidad_brier": 0.8866,
+      "auc": null
+     },
+     {
+      "trimestre": "2025Q1",
+      "sesiones": 60,
+      "variables_en_alarma": 0,
+      "habilidad_brier": -0.2855,
+      "auc": 0.7073
+     },
+     {
+      "trimestre": "2025Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 1,
+      "habilidad_brier": 0.4181,
+      "auc": 0.0
+     },
+     {
+      "trimestre": "2025Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 4,
+      "habilidad_brier": 0.2014,
+      "auc": 0.8616
+     },
+     {
+      "trimestre": "2025Q4",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": -0.2859,
+      "auc": 0.0351
+     },
+     {
+      "trimestre": "2026Q1",
+      "sesiones": 61,
+      "variables_en_alarma": 0,
+      "habilidad_brier": 0.3249,
+      "auc": 0.0763
+     },
+     {
+      "trimestre": "2026Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 3,
+      "habilidad_brier": 0.475,
+      "auc": 0.1942
+     },
+     {
+      "trimestre": "2026Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": -0.555,
+      "auc": null
+     }
+    ],
+    "falsas_alarmas": [
+     "2022Q2",
+     "2023Q2",
+     "2023Q3",
+     "2024Q2",
+     "2024Q3",
+     "2024Q4",
+     "2025Q2",
+     "2025Q3",
+     "2026Q2"
+    ],
+    "degradaciones_sin_alarma": [
+     "2025Q1",
+     "2025Q4",
+     "2026Q3"
+    ]
+   },
+   "NVDA": {
+    "estado": "ROJO",
+    "variables": [
+     {
+      "variable": "ret_1",
+      "psi_63": 0.3999,
+      "umbral": 0.4642,
+      "alarma": false
+     },
+     {
+      "variable": "ret_5",
+      "psi_63": 0.4983,
+      "umbral": 0.8897,
+      "alarma": false
+     },
+     {
+      "variable": "ret_22",
+      "psi_63": 1.5963,
+      "umbral": 3.2449,
+      "alarma": false
+     },
+     {
+      "variable": "vol_5",
+      "psi_63": 0.1986,
+      "umbral": 1.849,
+      "alarma": false
+     },
+     {
+      "variable": "vol_22",
+      "psi_63": 2.8719,
+      "umbral": 4.8828,
+      "alarma": false
+     },
+     {
+      "variable": "vol_66",
+      "psi_63": 4.7683,
+      "umbral": 7.0638,
+      "alarma": false
+     },
+     {
+      "variable": "vix",
+      "psi_63": 2.5506,
+      "umbral": 5.9255,
+      "alarma": false
+     },
+     {
+      "variable": "d_vix",
+      "psi_63": 0.1629,
+      "umbral": 0.8901,
+      "alarma": false
+     },
+     {
+      "variable": "parkinson",
+      "psi_63": 0.2332,
+      "umbral": 3.2846,
+      "alarma": false
+     },
+     {
+      "variable": "dist_sma50",
+      "psi_63": 1.6654,
+      "umbral": 4.1019,
+      "alarma": false
+     },
+     {
+      "variable": "rango_22",
+      "psi_63": 0.6675,
+      "umbral": 1.7551,
+      "alarma": false
+     },
+     {
+      "variable": "d_volumen",
+      "psi_63": 0.2851,
+      "umbral": 0.3496,
+      "alarma": false
+     }
+    ],
+    "trimestres": [
+     {
+      "trimestre": "2022Q2",
+      "sesiones": 37,
+      "variables_en_alarma": 11,
+      "habilidad_brier": 0.9762,
+      "auc": null
+     },
+     {
+      "trimestre": "2022Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 3,
+      "habilidad_brier": 0.7589,
+      "auc": null
+     },
+     {
+      "trimestre": "2022Q4",
+      "sesiones": 63,
+      "variables_en_alarma": 4,
+      "habilidad_brier": 0.8039,
+      "auc": null
+     },
+     {
+      "trimestre": "2023Q1",
+      "sesiones": 62,
+      "variables_en_alarma": 5,
+      "habilidad_brier": 0.215,
+      "auc": 0.5841
+     },
+     {
+      "trimestre": "2023Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 4,
+      "habilidad_brier": -0.485,
+      "auc": 0.1665
+     },
+     {
+      "trimestre": "2023Q3",
+      "sesiones": 63,
+      "variables_en_alarma": 0,
+      "habilidad_brier": 0.1336,
+      "auc": 0.7389
+     },
+     {
+      "trimestre": "2023Q4",
+      "sesiones": 63,
+      "variables_en_alarma": 1,
+      "habilidad_brier": -0.0285,
+      "auc": 0.3899
+     },
+     {
+      "trimestre": "2024Q1",
+      "sesiones": 61,
+      "variables_en_alarma": 6,
+      "habilidad_brier": 0.1197,
+      "auc": 0.55
+     },
+     {
+      "trimestre": "2024Q2",
+      "sesiones": 63,
+      "variables_en_alarma": 2,
+      "habilidad_brier": 0.3038,
+      "auc": null
+     },
+     {
+      "trimestre": "2024Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 4,
+      "habilidad_brier": 0.3575,
+      "auc": 0.4686
+     },
+     {
+      "trimestre": "2024Q4",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": -0.2544,
+      "auc": 0.2442
+     },
+     {
+      "trimestre": "2025Q1",
+      "sesiones": 60,
+      "variables_en_alarma": 6,
+      "habilidad_brier": 0.6516,
+      "auc": null
+     },
+     {
+      "trimestre": "2025Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 1,
+      "habilidad_brier": -0.329,
+      "auc": 0.9568
+     },
+     {
+      "trimestre": "2025Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 2,
+      "habilidad_brier": 0.4797,
+      "auc": null
+     },
+     {
+      "trimestre": "2025Q4",
+      "sesiones": 64,
+      "variables_en_alarma": 0,
+      "habilidad_brier": -0.1489,
+      "auc": 0.309
+     },
+     {
+      "trimestre": "2026Q1",
+      "sesiones": 61,
+      "variables_en_alarma": 1,
+      "habilidad_brier": -0.2977,
+      "auc": 0.1731
+     },
+     {
+      "trimestre": "2026Q2",
+      "sesiones": 62,
+      "variables_en_alarma": 1,
+      "habilidad_brier": -0.1449,
+      "auc": 0.3866
+     },
+     {
+      "trimestre": "2026Q3",
+      "sesiones": 64,
+      "variables_en_alarma": 2,
+      "habilidad_brier": -0.091,
+      "auc": 0.6186
+     }
+    ],
+    "falsas_alarmas": [
+     "2022Q2",
+     "2022Q3",
+     "2022Q4",
+     "2023Q1",
+     "2024Q1",
+     "2024Q2",
+     "2024Q3",
+     "2025Q1",
+     "2025Q3"
+    ],
+    "degradaciones_sin_alarma": [
+     "2024Q4",
+     "2025Q4"
+    ]
+   }
+  },
+  "variables": [
+   {
+    "variable": "ret_1",
+    "psi_63": 0.2121,
+    "umbral": 0.5721,
+    "alarma": false
+   },
+   {
+    "variable": "ret_5",
+    "psi_63": 0.4069,
+    "umbral": 1.1047,
+    "alarma": false
+   },
+   {
+    "variable": "ret_22",
+    "psi_63": 0.484,
+    "umbral": 2.66,
+    "alarma": false
+   },
+   {
+    "variable": "vol_5",
+    "psi_63": 0.5157,
+    "umbral": 1.8157,
+    "alarma": false
+   },
+   {
+    "variable": "vol_22",
+    "psi_63": 2.3097,
+    "umbral": 4.8352,
+    "alarma": false
+   },
+   {
+    "variable": "vol_66",
+    "psi_63": 5.6975,
+    "umbral": 6.2752,
+    "alarma": false
+   },
+   {
+    "variable": "vix",
+    "psi_63": 2.5506,
+    "umbral": 5.9255,
+    "alarma": false
+   },
+   {
+    "variable": "d_vix",
+    "psi_63": 0.1629,
+    "umbral": 0.8901,
+    "alarma": false
+   },
+   {
+    "variable": "parkinson",
+    "psi_63": 1.0003,
+    "umbral": 4.1375,
+    "alarma": false
+   },
+   {
+    "variable": "dist_sma50",
+    "psi_63": 1.1936,
+    "umbral": 3.903,
+    "alarma": false
+   },
+   {
+    "variable": "rango_22",
+    "psi_63": 0.6425,
+    "umbral": 1.5917,
+    "alarma": false
+   },
+   {
+    "variable": "d_volumen",
+    "psi_63": 0.3035,
+    "umbral": 0.3438,
+    "alarma": false
+   }
+  ],
+  "trimestres": [
+   {
+    "trimestre": "2022Q2",
+    "sesiones": 37,
+    "variables_en_alarma": 9,
+    "habilidad_brier": 0.9635,
+    "auc": null
+   },
+   {
+    "trimestre": "2022Q3",
+    "sesiones": 64,
+    "variables_en_alarma": 5,
+    "habilidad_brier": 0.82,
+    "auc": null
+   },
+   {
+    "trimestre": "2022Q4",
+    "sesiones": 63,
+    "variables_en_alarma": 6,
+    "habilidad_brier": 0.8109,
+    "auc": null
+   },
+   {
+    "trimestre": "2023Q1",
+    "sesiones": 62,
+    "variables_en_alarma": 4,
+    "habilidad_brier": 0.204,
+    "auc": 0.2301
+   },
+   {
+    "trimestre": "2023Q2",
+    "sesiones": 62,
+    "variables_en_alarma": 3,
+    "habilidad_brier": -0.4363,
+    "auc": 0.6102
+   },
+   {
+    "trimestre": "2023Q3",
+    "sesiones": 63,
+    "variables_en_alarma": 4,
+    "habilidad_brier": 0.2214,
+    "auc": 0.7544
+   },
+   {
+    "trimestre": "2023Q4",
+    "sesiones": 63,
+    "variables_en_alarma": 2,
+    "habilidad_brier": 0.228,
+    "auc": 0.8836
+   },
+   {
+    "trimestre": "2024Q1",
+    "sesiones": 61,
+    "variables_en_alarma": 3,
+    "habilidad_brier": 0.5749,
+    "auc": null
+   },
+   {
+    "trimestre": "2024Q2",
+    "sesiones": 63,
+    "variables_en_alarma": 0,
+    "habilidad_brier": -0.0308,
+    "auc": 0.4369
+   },
+   {
+    "trimestre": "2024Q3",
+    "sesiones": 64,
+    "variables_en_alarma": 0,
+    "habilidad_brier": 0.038,
+    "auc": 0.5523
+   },
+   {
+    "trimestre": "2024Q4",
+    "sesiones": 64,
+    "variables_en_alarma": 0,
+    "habilidad_brier": -0.2868,
+    "auc": 0.2629
+   },
+   {
+    "trimestre": "2025Q1",
+    "sesiones": 60,
+    "variables_en_alarma": 3,
+    "habilidad_brier": 0.3022,
+    "auc": 0.717
+   },
+   {
+    "trimestre": "2025Q2",
+    "sesiones": 62,
+    "variables_en_alarma": 1,
+    "habilidad_brier": 0.5255,
+    "auc": 0.981
+   },
+   {
+    "trimestre": "2025Q3",
+    "sesiones": 64,
+    "variables_en_alarma": 1,
+    "habilidad_brier": 0.6252,
+    "auc": 0.0317
+   },
+   {
+    "trimestre": "2025Q4",
+    "sesiones": 64,
+    "variables_en_alarma": 0,
+    "habilidad_brier": -0.2522,
+    "auc": 0.4872
+   },
+   {
+    "trimestre": "2026Q1",
+    "sesiones": 61,
+    "variables_en_alarma": 2,
+    "habilidad_brier": 0.2305,
+    "auc": 0.8171
+   },
+   {
+    "trimestre": "2026Q2",
+    "sesiones": 62,
+    "variables_en_alarma": 1,
+    "habilidad_brier": 0.1444,
+    "auc": 0.3924
+   },
+   {
+    "trimestre": "2026Q3",
+    "sesiones": 64,
+    "variables_en_alarma": 0,
+    "habilidad_brier": 0.012,
+    "auc": 0.8318
+   }
+  ],
+  "lectura": "VERDE no significa mercado en calma; hubo trimestres peores que la tasa base sin alarmas."
+ },
+ "auditoria": {
+  "reproduccion": {
+   "ok": true,
+   "registros": 30
+  },
+  "alteracion": {
+   "modificados": 2,
+   "detectados": 2
+  },
+  "huellas": [
+   {
+    "nombre": "modelos/vol_QQQ.joblib",
+    "sha256": "6bbca7653139e92c"
+   },
+   {
+    "nombre": "datos QQQ",
+    "sha256": "f924d1055ff777ee"
+   },
+   {
+    "nombre": "modelos/vol_BVN.joblib",
+    "sha256": "e4d361e01a612bfa"
+   },
+   {
+    "nombre": "datos BVN",
+    "sha256": "fa868741776d8b46"
+   },
+   {
+    "nombre": "modelos/vol_NVDA.joblib",
+    "sha256": "c33de420a460b62a"
+   },
+   {
+    "nombre": "datos NVDA",
+    "sha256": "c46c3fb0237e5a17"
+   }
+  ]
+ }
+}

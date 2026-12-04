@@ -85,7 +85,15 @@
     return salida;
   }
 
-  const Backtesting = { drawdown, series, verificar, interpretar, rebalanceo, pesoMaximo, pesoMedio, finesDeMes, TOLERANCIA_PP, COMISION, REFERENCIA, UNO_N, ARCHIVO };
+  /** CSV de las series visibles: fecha y, por serie, capital y caída; los mismos valores que la tabla del gráfico. Pura. */
+  function csvCurvas(c09, visibles, encabezados) {
+    const celda = v => { const s = String(v == null ? "" : v); return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+    const filas = [[encabezados.fecha].concat(...visibles.map(s => [encabezados.capital(s.clave), encabezados.caida(s.clave)]))]
+      .concat(c09.fechas.map((f, k) => [f].concat(...visibles.map(s => [s.curva[k], s.drawdown[k]]))));
+    return filas.map(f => f.map(celda).join(",")).join("\r\n") + "\r\n";
+  }
+
+  const Backtesting = { csvCurvas, drawdown, series, verificar, interpretar, rebalanceo, pesoMaximo, pesoMedio, finesDeMes, TOLERANCIA_PP, COMISION, REFERENCIA, UNO_N, ARCHIVO };
   if (typeof module !== "undefined" && module.exports) module.exports = Backtesting;
   if (typeof document === "undefined") return;
   global.Backtesting = Backtesting;
@@ -272,6 +280,7 @@ ${x.causas.length ? `<p>${esc(t("backtesting.causas_intro"))}</p><ul>${x.causas.
       const cb = e.target.closest("input[data-serie]");
       if (cb) { verSerie(cb.dataset.serie, cb.checked); EIA.ui.anunciar(t(cb.checked ? "backtesting.serie_visible" : "backtesting.serie_oculta", { serie: nombre(cb.dataset.serie) })); }
     });
+    $("#exportar-csv").addEventListener("click", exportarCSV);
     $("main").addEventListener("click", e => {
       const b = e.target.closest("button[data-rebalanceo]");
       if (!b) return;
@@ -280,6 +289,16 @@ ${x.causas.length ? `<p>${esc(t("backtesting.causas_intro"))}</p><ul>${x.causas.
       pintarRebalanceo();
       EIA.ui.anunciar(t("backtesting.tl_anuncio", { fecha: EIA.fmt.fecha(D.c09.carteras[carteraTL].rebalanceos[idxTL].fecha, "larga") }));
     });
+  }
+
+  function exportarCSV() {
+    const visibles = S.filter(s => !ocultas.has(s.clave));
+    if (!visibles.length) { EIA.ui.anunciar(t("backtesting.exportar_vacio")); return; }
+    const texto = csvCurvas(D.c09, visibles, { fecha: t("backtesting.col_fecha"), capital: k => t("backtesting.csv_capital", { serie: nombre(k) }), caida: k => t("backtesting.csv_caida", { serie: nombre(k) }) });
+    const url = URL.createObjectURL(new Blob(["\ufeff" + texto], { type: "text/csv;charset=utf-8" }));
+    const a = document.createElement("a"); a.href = url; a.download = "backtesting_" + D.c09.periodo.inicio + "_" + D.c09.periodo.fin + ".csv";
+    document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    EIA.ui.anunciar(t("backtesting.exportado", { n: visibles.length }));
   }
 
   /** Sección «Recalcular con otro periodo»: en el Modo real, el Worker de backtest con los cierres reales (D-03). */

@@ -9,7 +9,7 @@ import { leer, listar, ruta, PAGINAS } from "./_util.mjs";
 
 const contar = (txt, patron) => (txt.match(patron) || []).length;
 
-test("las 9 páginas existen, en el orden de la barra de navegación", () => {
+test("todas las páginas existen, en el orden de la barra de navegación", () => {
   assert.deepEqual(comun.PAGES.map(p => p[0]), PAGINAS);
   for (const p of PAGINAS) assert.ok(leer(p).length > 0, p);
 });

@@ -10,8 +10,8 @@ const ES = leerJSON("i18n", "es-PE.json"), EN = leerJSON("i18n", "en-US.json");
 test("compatibilidad con la base: se conservan $, fmt, loadJSON, store, PAGES, buildShell y showError", () => {
   for (const n of ["$", "$$", "fmt", "loadJSON", "store", "applyTheme", "buildShell", "showError", "PAGES", "EIA"]) assert.ok(n in comun, "falta " + n);
   for (const n of ["n", "pct", "usd", "cls"]) assert.equal(typeof fmt[n], "function", "fmt." + n);
-  assert.equal(PAGES.length, 9);
-  assert.deepEqual(PAGES.map(p => p[2]), ["dashboard", "watchlist", "trading", "leaderboard", "clasificacion", "regresion", "optimizador", "portafolios", "backtesting"]);
+  assert.equal(PAGES.length, 12);
+  assert.deepEqual(PAGES.map(p => p[2]), ["dashboard", "watchlist", "trading", "leaderboard", "clasificacion", "regresion", "optimizador", "portafolios", "backtesting", "explicabilidad", "ayuda", "acerca"]);
 });
 
 test("el Modo profesor es el que se abre por defecto (D-02)", () => {

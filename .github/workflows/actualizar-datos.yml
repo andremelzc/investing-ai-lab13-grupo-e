@@ -19,7 +19,6 @@ jobs:
     if: github.ref == 'refs/heads/main'
     permissions:
       contents: write
-      pages: write
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
@@ -61,7 +60,6 @@ jobs:
           path: data_real/
           retention-days: 7
       - name: Publicar exclusivamente data_real en main
-        id: publicar
         run: |
           git add -A -- data_real
           if git diff --cached --quiet; then
@@ -73,9 +71,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "data: actualizar publicación real validada"
           git push origin HEAD:main
-          echo "cambio=true" >> "$GITHUB_OUTPUT"
-      - name: Reconstruir Pages con los datos publicados
-        if: steps.publicar.outputs.cambio == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+# La publicación en Pages la hace publicar.yml cuando este flujo termina bien.

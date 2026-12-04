@@ -25,7 +25,9 @@
     ["trading.html", "nav.trading", "trading"], ["leaderboard.html", "nav.leaderboard", "leaderboard"],
     ["clasificacion.html", "nav.clasificacion", "clasificacion", 1], ["regresion.html", "nav.regresion", "regresion", 1],
     ["optimizador.html", "nav.optimizador", "optimizador", 1], ["portafolios.html", "nav.portafolios", "portafolios", 1],
-    ["backtesting.html", "nav.backtesting", "backtesting", 1]
+    ["backtesting.html", "nav.backtesting", "backtesting", 1],
+    ["explicabilidad.html", "nav.explicabilidad", "explicabilidad", 1], ["ayuda.html", "nav.ayuda", "ayuda", 1],
+    ["acerca.html", "nav.acerca", "acerca", 1]
   ];
 
   /* ───────────── Utilidades ───────────── */

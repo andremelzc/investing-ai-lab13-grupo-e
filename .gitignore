@@ -29,3 +29,6 @@ figma-make-workspace/
 video/
 *.mp4
 *.wav
+
+# Salidas locales de la capa de explicabilidad
+explicabilidad/salidas/
